@@ -29,3 +29,9 @@ TypeScript supports types only with default imports:
 ```js
 import BaseModal from 'basemodalts';
 ```
+
+Directly in your html (global variable is `BaseModal`):
+
+```html
+<script src="https://unpkg.com/basemodelts"></script>
+```
