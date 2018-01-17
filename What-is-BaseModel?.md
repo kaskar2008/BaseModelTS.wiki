@@ -13,7 +13,7 @@ When you are specifying a field set, you might also need a type for a field. I c
 The last, but not least - **Modifiers**. It is basically how each field will be prepared before sending. Wait, what? You might say: "Hey! Haven't you been telling about Processors already?"... Well, the answer is Yes and No.
 Processor has some restrictions.
 
-They can't:
+Processors can't:
 * get a parameter to a callback
 * stop the chain
 
