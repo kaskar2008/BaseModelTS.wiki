@@ -10,7 +10,8 @@ Before sending any request you should specify the way your data will be treated.
 When you are specifying a field set, you might also need a type for a field. I call it - Processor. It is basically how each field will be prepared before sending.
 
 ### Modifiers
-The last, but not least - **Modifiers**. It is basically how each field will be prepared before sending. Wait, what? You might say: "Hey! Haven't you been telling about Processors already?"... Well, the answer is Yes and No. Processor have some restrictions.
+The last, but not least - **Modifiers**. It is basically how each field will be prepared before sending. Wait, what? You might say: "Hey! Haven't you been telling about Processors already?"... Well, the answer is Yes and No.
+Processor has some restrictions.
 
 They can't:
 * get a parameter to a callback
