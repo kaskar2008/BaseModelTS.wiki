@@ -1,4 +1,4 @@
-**BaseModel** was creating for the sake of DRY. The main concept is a storage layer (or a Proxy) for some data, and a FieldSet, describes how this data will be treated before the request. A simple abstraction that provides you some special mechanisms called **Fields**, **FieldProcessors**, **Modifiers** and, of course, **Containers**
+**BaseModel** was created for the sake of DRY. The main concept is a storage layer (or a Proxy) for some data, and a FieldSet, describes how this data will be treated before the request. A simple abstraction that provides you some special mechanisms called **Fields**, **FieldProcessors**, **Modifiers** and, of course, **Containers**
 
 ### Containers
 This is the "center of the Universe" :) Container represents the behavior of 1 request (ideal). It has a name, a field set and a data storage (or a Proxy, if you want to use an external source of data for this container)
